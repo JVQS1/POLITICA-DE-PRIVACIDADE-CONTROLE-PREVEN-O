@@ -5,6 +5,7 @@ Este repositório contém a Política de Privacidade do aplicativo **Controle Pr
 ## Acesso Online
 
 A política de privacidade está disponível publicamente em:
+
 - GitHub Pages: [https://jvqs1.github.io/POLITICA-DE-PRIVACIDADE-CONTROLE-PREVEN-O/](https://jvqs1.github.io/POLITICA-DE-PRIVACIDADE-CONTROLE-PREVEN-O/)
 
 ## Estrutura
@@ -15,6 +16,7 @@ A política de privacidade está disponível publicamente em:
 ## Para Desenvolvedores
 
 Esta política deve ser:
+
 1. Linkada no aplicativo móvel
 2. Referenciada na Google Play Store/Apple App Store
 3. Mantida atualizada conforme mudanças no app

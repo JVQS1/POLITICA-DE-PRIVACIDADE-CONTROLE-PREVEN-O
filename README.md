@@ -9,12 +9,14 @@ O **Controle Prevenção** é um aplicativo móvel desenvolvido para auxiliar pr
 ## 2. Informações que Coletamos
 
 ### 2.1 Informações Fornecidas pelo Usuário
+
 - **Dados de cadastro:** Nome, informações profissionais relevantes para o controle preventivo
 - **Registros de atividades:** Dados inseridos pelo usuário relacionados às atividades de prevenção
 - **Arquivos e documentos:** Imagens, documentos e outros arquivos carregados pelo usuário
 - **Preferências do aplicativo:** Configurações personalizadas pelo usuário
 
 ### 2.2 Informações Coletadas Automaticamente
+
 - **Dados de uso:** Como você interage com o aplicativo
 - **Informações do dispositivo:** Modelo, sistema operacional, identificadores únicos
 - **Dados de localização:** Apenas quando explicitamente autorizado para funcionalidades específicas
@@ -33,11 +35,13 @@ Utilizamos suas informações para:
 ## 4. Armazenamento e Proteção de Dados
 
 ### 4.1 Armazenamento Local
+
 - Os dados são armazenados principalmente no dispositivo do usuário
 - Utilizamos tecnologias de criptografia para proteger informações sensíveis
 - Backups locais são criados conforme configurações do usuário
 
 ### 4.2 Medidas de Segurança
+
 - Criptografia de dados sensíveis
 - Acesso restrito às funcionalidades do dispositivo
 - Validação de integridade dos dados
@@ -56,16 +60,19 @@ Utilizamos suas informações para:
 O aplicativo solicita as seguintes permissões:
 
 ### 6.1 Câmera
+
 - **Finalidade:** Capturar imagens para documentação de atividades preventivas
 - **Quando:** Apenas quando você utiliza a funcionalidade de captura de imagem
 - **Controle:** Pode ser revogada nas configurações do dispositivo
 
 ### 6.2 Armazenamento
+
 - **Finalidade:** Salvar e acessar documentos, imagens e dados do aplicativo
 - **Quando:** Para funcionalidades de salvamento e carregamento de arquivos
 - **Controle:** Essencial para o funcionamento básico do app
 
 ### 6.3 Notificações
+
 - **Finalidade:** Alertas sobre atividades preventivas e lembretes
 - **Quando:** Conforme configurações definidas pelo usuário
 - **Controle:** Pode ser desabilitada nas configurações do dispositivo
@@ -105,6 +112,7 @@ Podemos atualizar esta Política de Privacidade periodicamente. Notificaremos so
 ## 12. Conformidade Legal
 
 Esta política está em conformidade com:
+
 - Lei Geral de Proteção de Dados (LGPD) - Brasil
 - Regulamento Geral sobre a Proteção de Dados (GDPR) - União Europeia
 - California Consumer Privacy Act (CCPA) - Estados Unidos
